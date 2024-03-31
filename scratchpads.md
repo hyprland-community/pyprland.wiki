@@ -235,9 +235,9 @@ process_tracking = false
 
 > [!tip]
 > To list windows by class and title you can use:
-> `hyprctl -j clients | jq '.[]|[.class,.title]'`
+> - `hyprctl -j clients | jq '.[]|[.class,.title]'`
 > or if you prefer a graphical tool
-> `rofi -show window`
+> - `rofi -show window`
 
 # Monitor specific overrides
 
