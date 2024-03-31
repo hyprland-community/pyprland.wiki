@@ -222,15 +222,22 @@ This will automatically force `lazy = false` and `class_match = true` to help wi
 
 It requires defining a `class` option.
 
-Eg:
+Eg of a website using brave:
 
 ```toml
-[scratchpads.music]
-command = "google-chrome --profile-directory=Default --app-id=cinhimbnkkaeohfgghhklpknlkffjgod"
-class = "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default"
-size = "50% 50%"
+[scratchpads.gpt]
+animation = "fromTop"
+command = "brave --profile-directory=Default --app=https://chat.openai.com"
+class = "brave-chat.openai.com__-Default"
+size = "75% 60%"
 process_tracking = false
 ```
+
+> [!tip]
+> To list windows by class and title you can use:
+> `hyprctl -j clients | jq '.[]|[.class,.title]'`
+> or if you prefer a graphical tool
+> `rofi -show window`
 
 # Monitor specific overrides
 
