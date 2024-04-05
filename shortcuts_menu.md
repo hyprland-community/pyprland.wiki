@@ -87,7 +87,7 @@ You must define a list of objects, containing:
 > ```toml
 > {name="entry", command="cliphist list", filter="s/\t.*//"},
 > ```
-> Currently only "sed/vi substitution" syntax is supported - [groups are supported](https://docs.python.org/3/library/re.html).
+> check the [filters] page for more details
 
 The last item of the list must be a string which is the command to run. Variables can be used enclosed in `[]`.
 

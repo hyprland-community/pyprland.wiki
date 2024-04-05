@@ -1,0 +1,75 @@
+Search folders for images and sets the background image at a regular interval.
+Images are selected randomly from the full list of images found.
+
+It serves two purposes:
+
+- adding support to random background picking to any too
+- quickly testing different tools with a minimal effort
+
+Minimal example (uses `swaybg` by default):
+
+```toml
+[wallpapers]
+path = "/home/fab/Images/wallpapers/"
+```
+
+More complex, using `swww` as a backend (not recommended because of its stability):
+
+```toml
+[wallpapers]
+path = "/home/fab/Images/wallpapers/"
+interval = 60 # change every hour
+extensions = ["jpg", "jpeg"]
+recurse = true
+# Using swww
+command = "swww img --transition-type any"
+clear_command = "swww clear"
+```
+
+Note that for applications like `swww`, you'll need to start a daemon separately (eg: from `hyprland.conf`).
+
+> [!note]
+> **Added in version 2.2.0**
+
+# Commands
+
+- `wall next`: Changes the current background image
+- `wall clear`: Removes the current background image
+
+# Configuration
+
+
+## `path`
+
+path to a folder or list of folders that will be searched. Can also be a list, eg:
+
+```toml
+path = ["/home/fab/Images/Portraits/", "/home/fab/Images/Landscapes/"]
+```
+
+## `interval` (optional)
+
+defaults to `10`
+
+How long (in minutes) a background should stay in place
+
+
+## `command` (optional)
+
+Overrides the default command to set the background image. The image path will be appended to this command.
+
+## `clear_command` (optional)
+
+Instead of killing the `command` program to clear the background, run the provided command instead.
+
+## `extensions` (optional)
+
+defaults to `["png", "jpg", "jpeg"]`
+
+List of valid wallpaper image extensions.
+
+## `recurse` (optional)
+
+defaults to `false`
+
+When enabled, will also search sub-directories recursively.
