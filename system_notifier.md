@@ -64,7 +64,7 @@ pattern = 'special value:'
 The pattern is any regular expression.
 
 The [[filters]] allows to change the text before the notification, eg:
-`filter='s/.*special value: (\d+)/Value=\1/'`
+`filter="s/.*special value: (\d+)/Value=\1/"`
 will set a filter so a string "special value: 42" will lead to the notification "Value=42"
 
 You can also provide an optional **color** in `"hex"` or `"rgb()"` format
