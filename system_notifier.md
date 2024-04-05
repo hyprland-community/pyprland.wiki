@@ -1,7 +1,17 @@
 This plugin adds system notifications based on journal logs (or any program's output).
 It monitors specified **sources** for log entries matching predefined **patterns** and generates notifications accordingly (after applying an optional **filter**).
 
-By default a "journal" parser is provided, defined as follows (may change over time, provided as an example):
+Minimal configuration:
+
+```toml
+[[system_notifier.sources]]
+command = "sudo journalctl -fx"
+parser = "journal"
+```
+
+In general you will also need to define some **parsers**.
+By default a **"journal"** parser is provided, otherwise you need to define your own rules.
+This built-in configuration is close to this one, provided as an example:
 
 ```toml
 [[system_notifier.parsers.journal]]
@@ -24,14 +34,6 @@ pattern = "usb \d+-[0-9.]+: Product: "
 filter = "s/.*usb \d+-[0-9.]+: Product: (.*)/USB plugged: \1/"
 ```
 
-you can use it by adding one source:
-
-```toml
-[[system_notifier.sources]]
-command = "sudo journalctl -fx"
-parser = "journal"
-```
-
 > [!note]
 > **Added in version 2.2.0**
 
@@ -42,18 +44,31 @@ parser = "journal"
 List of sources to enable (by default nothing is enabled)
 
 Each source must contain a `command` to run and a `parser` to use.
+
 You can also use a list of parsers, eg:
+
 ```toml
 [[system_notifier.sources]]
 command = "sudo journalctl -fkn"
 parser = ["journal", "custom_parser"]
 ```
 
+### command
+
+This is the long-running command (eg: `tail -f <filename>`) returning the stream of text that will be updated. Aa common option is the system journal output (eg: `journalctl -u nginx`)
+
+### parser
+
+Sets the list of rules / parser to be used to extract lines of interest.
+Must match a list of rules defined as `system_notifier.parsers.<parser_name>`.
+
 ## `parsers`
 
 A list of available parsers that can be used to detect lines of interest in the **sources** and re-format it before issuing a notification.
 
-Each parser definition must contain a **pattern** and optionally a **filter**, eg:
+Each parser definition must contain a **pattern** and optionally a **filter** and a **color**.
+
+### pattern
 
 ```toml
 [[system_notifier.parsers.custom_parser]]
@@ -63,9 +78,13 @@ pattern = 'special value:'
 
 The pattern is any regular expression.
 
+### filter
+
 The [[filters]] allows to change the text before the notification, eg:
 `filter="s/.*special value: (\d+)/Value=\1/"`
 will set a filter so a string "special value: 42" will lead to the notification "Value=42"
+
+### color
 
 You can also provide an optional **color** in `"hex"` or `"rgb()"` format
 
