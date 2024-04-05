@@ -25,6 +25,12 @@ The `Extension` interface provides a couple of built-in attributes:
 > [!important]
 > Contact me to get your extension listed on the home page
 
+> [!tip]
+> You can set a `plugins_paths=["/custom/path/example"]` in the `hyprland` section of the configuration to add extra paths (eg: during development).
+
+> [!Note]
+> If your extension is at the root of the plugin (this is not recommended, preferable add a name space, as in `johns_pyprland.super_feature`, rather than `super_feature`) you can still import it using the `external:` prefix when you refer to it in the `plugins` list.
+
 # Documentation
 
 Run `tox run -e doc` and visit http://localhost:8080
