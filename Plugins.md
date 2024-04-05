@@ -40,4 +40,6 @@
         If you think the multi-screen behavior of Hyprland is not usable or broken/unexpected, this is probably for you.
 - 🌟🌟🌟 [[shift_monitors]] moves workspaces from monitor to monitor (caroussel)
 - 🌟🌟🌟 [[monitors]] allows relative placement of monitors
+- 🌟🌟 [[system_notifications]] open streams (eg: journal logs) and trigger notifications
+- 🌟🌟 [[wallpapers]] handles random wallpapers at regular interval (from a folder)
 

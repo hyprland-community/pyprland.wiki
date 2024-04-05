@@ -8,8 +8,10 @@
     - [[magnify]]
     - [[scratchpads]]
     - [[shortcuts_menu]]
+    - [[system_notifier]]
     - [[toggle_dpms]]
     - [[toggle_special]]
+    - [[wallpapers]]
     - Multi screen:
         - [[monitors]]
         - [[shift_monitors]]
