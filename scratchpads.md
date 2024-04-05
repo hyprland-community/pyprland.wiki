@@ -222,15 +222,20 @@ This will automatically force `lazy = false` and `class_match = true` to help wi
 
 It requires defining a `class` option.
 
-Eg of a website using brave:
-
 ```toml
+# Chat GPT on Brave
 [scratchpads.gpt]
 animation = "fromTop"
 command = "brave --profile-directory=Default --app=https://chat.openai.com"
 class = "brave-chat.openai.com__-Default"
 size = "75% 60%"
 process_tracking = false
+
+# Some chrome app
+[scratchpads.music]
+command = "google-chrome --profile-directory=Default --app-id=cinhimbnkkaeohfgghhklpknlkffjgod"
+class = "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default"
+size = "50% 50%"
 ```
 
 > [!tip]
