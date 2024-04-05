@@ -5,7 +5,6 @@ By default a "journal" parser is provided, defined as follows (may change over t
 
 ```toml
 [[system_notifier.parsers.journal]]
-
 pattern = "([a-z0-9]+): Link UP$"
 filter = "s/.*\[\d+\]: ([a-z0-9]+): Link.*/\1 is active/"
 color= "#00aa00"
