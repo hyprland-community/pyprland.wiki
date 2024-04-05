@@ -27,6 +27,8 @@
 
     [![demo video](https://img.youtube.com/vi/vEr9eeSJYDc/1.jpg)](https://www.youtube.com/watch?v=vEr9eeSJYDc)
 
+- 🌟🌟 [[system_notifier]] open streams (eg: journal logs) and trigger notifications
+- 🌟🌟 [[wallpapers]] handles random wallpapers at regular interval (from a folder)
 - 🌟 [[expose]] exposes all the windows for a quick "jump to" feature
 
     [![demo video](https://img.youtube.com/vi/ce5HQZ3na8M/1.jpg)](https://www.youtube.com/watch?v=ce5HQZ3na8M)
@@ -40,6 +42,4 @@
         If you think the multi-screen behavior of Hyprland is not usable or broken/unexpected, this is probably for you.
 - 🌟🌟🌟 [[shift_monitors]] moves workspaces from monitor to monitor (caroussel)
 - 🌟🌟🌟 [[monitors]] allows relative placement of monitors
-- 🌟🌟 [[system_notifier]] open streams (eg: journal logs) and trigger notifications
-- 🌟🌟 [[wallpapers]] handles random wallpapers at regular interval (from a folder)
 
