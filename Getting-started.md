@@ -73,7 +73,8 @@ exec-once = pypr
 ```
 
 > [!note]
-> Using a virtual environment, you may want to set the full path (eg: `/home/bob/venv/bin/pypr`)
+> To avoid issues (eg: you have a complex setup, maybe using a virtual environment), you may want to set the full path (eg: `/home/bob/venv/bin/pypr`).
+> You can get it from `which pypr` in a working terminal
 
 Once the `pypr` daemon is started (cf `exec-once`), you can list the eventual commands which have been added by the plugins using `pypr -h` or `pypr help`, those commands are generally meant to be use via key bindings, see the `hyprland.conf` part of *Configuring* section below.
 
