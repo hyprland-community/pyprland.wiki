@@ -1,6 +1,6 @@
-Defines commands that should run in dropdowns. Successor of [hpr-scratcher](https://github.com/hyprland-community/hpr-scratcher), it's fully compatible, just put the configuration under "scratchpads".
+Easily toggle the visibility of applications you use the most.
 
-Syntax:
+Configurable and flexible, while supporting complex setups it's easy to get started with:
 
 ```toml
 [scratchpads.name]
@@ -43,6 +43,9 @@ bind = $mainMod,A,exec,pypr toggle term
 
 Note that when `class` is provided, the window is automatically managed by pyprland.
 When you create a scratchpad called "name", it will be hidden in `special:scratch_<name>`.
+
+> [!note]
+> If you wish to have a more generic space for any application you may run, check [[toggle_special]].
 
 # Commands
 
