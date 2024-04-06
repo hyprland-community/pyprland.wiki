@@ -11,6 +11,8 @@ The `pypr` tool only have a few built-in commands:
   - new plugins will be loaded
   - configuration items will be updated (most plugins will use the new values on the next usage)
 
+Other commands are implemented by adding [plugins](Plugins).
+
 > [!important]
 > - with no argument it runs the daemon (doesn't fork in the background)
 >
@@ -21,9 +23,9 @@ The `pypr` tool only have a few built-in commands:
 > Eg: `pypr shift_monitors` and `pypr shift-monitors` will run the same command
 
 
-Other commands are implemented by adding [plugins](Plugins).
+## Configuration file
 
-The config file uses the following [syntax](https://toml.io/):
+The configuration file uses a [TOML format](https://toml.io/) with the following as the bare minimum:
 
 ```toml
 [pyprland]
