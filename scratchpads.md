@@ -57,6 +57,8 @@ When you create a scratchpad called "name", it will be hidden in `special:scratc
 
 This is the command you wish to run in the scratchpad.
 
+It supports [[Variables]]
+
 ## `animation` (optional)
 
 Type of animation to use, default value is "fromTop":

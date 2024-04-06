@@ -1,7 +1,7 @@
 Pypr consists in two things:
 
 - **a tool**: `pypr` which runs the daemon (service), but also allows to interract with it
-- **some config file**: `~/.config/hypr/pyprland.toml` (or the path set using `--config`)
+- **some config file**: `~/.config/hypr/pyprland.toml` (or the path set using `--config`) using the [TOML](https://toml.io/en/) format
 
 The `pypr` tool only have two built-in commands:
 

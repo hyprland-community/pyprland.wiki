@@ -39,7 +39,7 @@ All the [menu](_menu) configuration items are also available.
 
 ## `entries`
 
-Defines the menu entries.
+Defines the menu entries. Supports [[Variables]]
 
 ```toml
 [shortcuts_menu.entries]
