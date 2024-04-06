@@ -1,10 +1,11 @@
 Pypr consists in two things:
 
-- **a tool**: `pypr` which runs the daemon (service), but also allows to interract with it
+- **a tool**: `pypr` which runs the daemon (service), but also allows to interact with it
 - **some config file**: `~/.config/hypr/pyprland.toml` (or the path set using `--config`) using the [TOML](https://toml.io/en/) format
 
-The `pypr` tool only have two built-in commands:
+The `pypr` tool only have a few built-in commands:
 
+- `exit` will terminate the service process
 - `help` lists available commands (including plugins commands)
 - `reload` reads the configuration file and apply some changes:
   - new plugins will be loaded
@@ -41,7 +42,7 @@ suboption = "config value"
 
 ## Installation
 
-Check your OS package manager first, eg, for archlinux, you can find it on AUR, eg with [yay](https://github.com/Jguer/yay): `yay pyprland`
+Check your OS package manager first, eg, for Archlinux, you can find it on AUR, eg with [yay](https://github.com/Jguer/yay): `yay pyprland`
 
 Otherwise, use the python package manager *inside a virtual environment* (`python -m venv somefolder && source ./somefolder/bin/activate`):
 
@@ -107,6 +108,9 @@ plugins = [
   "workspaces_follow_focus",
 ]
 
+[monitors.placement]
+"Acer".top_center_of = "Sony"
+
 [workspaces_follow_focus]
 max_workspaces = 9
 
@@ -140,14 +144,6 @@ class = "pavucontrol"
 lazy = true
 size = "40% 90%"
 unfocus = "hide"
-
-[monitors]
-unknown = "wlrlui"
-
-[monitors.placement]
-"Sony".top_of = ["Brand X", "Other Brand"]
-"Acer".left_end_of = "Sony"
-"MSI Gaming stuff".bottom_center_of = "(HDMI-A-1)"
 ```
 
 Some of those plugins may require changes in your `hyprland.conf` to fully operate or to provide a convenient access to a command, eg:
