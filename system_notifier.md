@@ -1,6 +1,8 @@
 This plugin adds system notifications based on journal logs (or any program's output).
 It monitors specified **sources** for log entries matching predefined **patterns** and generates notifications accordingly (after applying an optional **filter**).
 
+Sources are commands that return a stream of text (eg: journal, mqtt, tail -f, ...) which is sent to a parser that will use a [regular expression pattern](https://en.wikipedia.org/wiki/Regular_expression) to detect lines of interest and optionally transform them before sending the notification.
+
 Minimal configuration:
 
 ```toml
