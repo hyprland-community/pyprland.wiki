@@ -126,6 +126,9 @@ default value is `60`.
 
 number of pixels separating the scratchpad from the screen border, depends on the [animation](#animation) set.
 
+> [!Info]
+> Since version 2.2.4 it is also possible to set a string to express percentages of the screen (eg: '`3%`').
+
 ## `lazy` (optional)
 
 default to `false`.
@@ -191,9 +194,23 @@ Forces the `lazy` option.
 
 ## `offset` (optional)
 
-In pixels, default to `0` (automatic: uses the monitor dimension).
+In pixels, default to `0` (client's window size + margin).
 
-number of pixels for the **hide** animation (how far the window will go).
+Number of pixels for the **hide** sliding animation (how far the window will go).
+
+> [!tip]
+> - Since version 2.2.4 it is also possible to set a string to express percentages of the client window
+> - `margin` is automatically added to the offset
+> - automatic (value not set) is same as `"100%"`
+
+## `hide_delay` (optional)
+
+Defaults to `0.2`
+
+Delay (in seconds) after which the hide animation happens, before hiding the scratchpad.
+
+> [!note]
+> Added in 2.2.4
 
 ## `restore_focus` (optional)
 
