@@ -209,6 +209,12 @@ Defaults to `0.2`
 
 Delay (in seconds) after which the hide animation happens, before hiding the scratchpad.
 
+Rule of thumb, if you have an animation with speed "7", as in:
+```bash
+    animation = windowsOut, 1, 7, easeInOut, popin 80%`
+```
+You can divide the value by two and round to the lowest value, here `3`, then divide by 10, leading to `hide_delay = 0.3`.
+
 > [!note]
 > Added in 2.2.4
 
