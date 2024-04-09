@@ -42,6 +42,12 @@ plugin_option = 42
 suboption = "config value"
 ```
 
+You can also split your configuration into multiple files that will be loaded in the provided order after the main file (added in 2.2.4):
+```toml
+[pyprland]
+include = ["/shared/pyprland.toml", "~/pypr_extra_config.toml"]
+```
+
 ## Installation
 
 Check your OS package manager first, eg, for Archlinux, you can find it on AUR, eg with [yay](https://github.com/Jguer/yay): `yay pyprland`
