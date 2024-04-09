@@ -6,6 +6,7 @@ Pypr consists in two things:
 The `pypr` tool only have a few built-in commands:
 
 - `exit` will terminate the service process
+- `edit` edit the configuration using your `$EDITOR` (or `vi`), reloads on exit - added in 2.2.4
 - `help` lists available commands (including plugins commands)
 - `reload` reads the configuration file and apply some changes:
   - new plugins will be loaded
