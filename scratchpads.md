@@ -265,6 +265,18 @@ size = "50% 50%"
 > - `hyprctl -j clients | jq '.[]|[.class,.title]'`
 > - or if you prefer a graphical tool: `rofi -show window`
 
+## `alt_toggle` (optional)
+
+Default value is `false`
+
+When enabled, use an alternative `toggle` command logic for multi-screen setups.
+It applies when the `toggle` command is triggered and the toggled scratchpad is visible on a screen which is not the focused one.
+
+Instead of moving the scratchpad to the focused screen, it will hide the scratchpad.
+
+> [!note]
+> Added in 2.2.4
+
 # Monitor specific overrides
 
 You can use different settings for a specific screen.
