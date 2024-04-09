@@ -126,7 +126,7 @@ default value is `60`.
 
 number of pixels separating the scratchpad from the screen border, depends on the [animation](#animation) set.
 
-> [!Info]
+> [!info]
 > Since version 2.2.4 it is also possible to set a string to express percentages of the screen (eg: '`3%`').
 
 ## `lazy` (optional)
