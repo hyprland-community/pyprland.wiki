@@ -65,12 +65,10 @@ pip install pyprland
 > ```sh
 > curl https://raw.githubusercontent.com/hyprland-community/pyprland/main/scripts/get-pypr | sh
 > ```
-> It will only create:
-> 
-> - /var/cache/pypr
-> - /usr/local/bin/pypr
->
-> *You will have to install **python** and **asyncio** using your OS packages*
+> To **completely** remove it from your system, run:
+> ```sh
+> sudo rm -fr /var/cache/pypr /usr/local/bin/pypr
+> ```
 
 
 ## Running
