@@ -82,7 +82,7 @@ defaults to `false`
 When enabled, will also search sub-directories recursively.
 
 
-## `unique`
+## `unique` (optional)
 
 defaults to `false`
 
