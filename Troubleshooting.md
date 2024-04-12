@@ -19,7 +19,7 @@ pypr --debug /dev/null > /tmp/pypr_launch_log.txt 2>&1
 > *TLDR*
 >
 > If a process isn't behaving properly, try `process_tracking = false` or `match_by = "class"`.
-> Check [[scratchpads_advanced]] for more details.
+> Check [this page](scratchpads_advanced) for more details.
 
 ## Disable PID tracking (eg: `emacsclient`)
 
