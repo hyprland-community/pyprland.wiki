@@ -3,7 +3,7 @@ Images are selected randomly from the full list of images found.
 
 It serves two purposes:
 
-- adding support to random background picking to any too
+- adding support for random images to any background setting tool
 - quickly testing different tools with a minimal effort
 
 It allows "zapping" current backgrounds, clearing it to go distraction free and optionally make them different for each screen.
