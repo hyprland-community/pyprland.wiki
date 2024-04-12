@@ -125,8 +125,8 @@ class = "term_quake"
 
 To go beyond the basic setup and have a look at every configuration item, you can read the following pages:
 
-- [[scratchpads_rare]] contains options for fine-tuners or specific tastes (eg: i3 compatibility)
-- [[scratchpads_advanced]] contains options for "broken" applications, use only if you can't get it to work otherwise
+- [Rare](scratchpads_rare) contains options for fine-tuners or specific tastes (eg: i3 compatibility)
+- [Advanced](scratchpads_advanced) contains options for "broken" applications, use only if you can't get it to work otherwise
 
 You can also find more
 
