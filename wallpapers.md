@@ -59,7 +59,7 @@ How long (in minutes) a background should stay in place
 
 ## `command` (optional)
 
-Overrides the default command to set the background image. [variables] are replaced with the appropriate values, you must use a "[file]" placeholder for the image path. eg:
+Overrides the default command to set the background image. [[variables]] are replaced with the appropriate values, you must use a `"[file]"` placeholder for the image path. eg:
 
 ```
 swaybg -m fill -i "[file]"
@@ -67,7 +67,13 @@ swaybg -m fill -i "[file]"
 
 ## `clear_command` (optional)
 
-Instead of killing the `command` program to clear the background, run the provided command instead.
+By default `clear` command kills the `command` program.
+
+Instead of that, you can provide a command to clear the background. eg:
+
+```
+clear_command = "swaybg clear"
+``````
 
 ## `extensions` (optional)
 
