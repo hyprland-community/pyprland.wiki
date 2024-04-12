@@ -1,6 +1,6 @@
 # Troubleshooting configuration options for scratchpads
 
-## `match_by` (use only if really needed)
+## `match_by` (optional)
 
 Default value is `"pid"`
 When set to a sensitive client property value (eg: `class`, `initialClass`, `title`, `initialTitle`), will match the client window using the provided property instead of the PID of the process.
@@ -36,7 +36,7 @@ title = "re:.*some string.*"
 Will set `match_by="class"` if set to `true` - support will be dropped in the future.
 
 
-## `process_tracking` (use only if really needed)
+## `process_tracking` (optional)
 
 Default value is `true`
 
