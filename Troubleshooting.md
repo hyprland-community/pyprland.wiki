@@ -39,7 +39,7 @@ On top of requiring the class based window tracking (using `match_by`), the proc
 
 However, this is possible to run those apps in a scratchpad by setting `process_tracking = false`.
 
-Check [the `process_tracking` option](https://github.com/hyprland-community/pyprland/wiki/Plugins#process_tracking-optional---discouraged)
+Check [the `process_tracking` option](https://github.com/hyprland-community/pyprland/wiki/scratchpads_advanced#process_tracking-optional)
 
 ## Pypr freezes for some time when I show a scratchpad for the first time
 
