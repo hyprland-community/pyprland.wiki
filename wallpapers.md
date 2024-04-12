@@ -6,11 +6,14 @@ It serves two purposes:
 - adding support to random background picking to any too
 - quickly testing different tools with a minimal effort
 
+It allows "zapping" current backgrounds, clearing it to go distraction free and optionally make them different for each screen.
+
 Minimal example (uses `swaybg` by default):
 
 ```toml
 [wallpapers]
-path = "/home/fab/Images/wallpapers/"
+path = "/home/fab/Images/wallpapers/" # path to the folder with images
+unique = true # set a different wallpaper for each screen
 ```
 
 More complex, using `swww` as a backend (not recommended because of its stability):
