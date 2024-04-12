@@ -61,6 +61,7 @@ process_tracking = false
 command = "google-chrome --profile-directory=Default --app-id=cinhimbnkkaeohfgghhklpknlkffjgod"
 class = "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default"
 size = "50% 50%"
+process_tracking = false
 ```
 
 > [!tip]
