@@ -59,7 +59,7 @@ How long (in minutes) a background should stay in place
 
 ## `command` (optional)
 
-Overrides the default command to set the background image. [[variables]] are replaced with the appropriate values, you must use a `"[file]"` placeholder for the image path. eg:
+Overrides the default command to set the background image. [Variables](variables) are replaced with the appropriate values, you must use a `"[file]"` placeholder for the image path. eg:
 
 ```
 swaybg -m fill -i "[file]"
@@ -94,8 +94,10 @@ defaults to `false`
 
 When enabled, will set a different wallpaper for each screen.
 
-If you are not using the default application, ensure you are using "[output]" in the command template.
+If you are not using the default application, ensure you are using "[output]" in the [command](#command) template.
+
 Example for swaybg: `swaybg -o [output] -m fill -i "[file]"`
 
 > [!note]
 > Added in 2.2.5
+
