@@ -22,7 +22,7 @@ interval = 60 # change every hour
 extensions = ["jpg", "jpeg"]
 recurse = true
 # Using swww
-command = "swww img --transition-type any [file]"
+command = "swww img --transition-type any \"[file]\""
 clear_command = "swww clear"
 ```
 
