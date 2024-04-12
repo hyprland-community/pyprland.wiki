@@ -12,7 +12,7 @@ Minimal example (uses `swaybg` by default):
 
 ```toml
 [wallpapers]
-path = "/home/fab/Images/wallpapers/" # path to the folder with images
+path = "/home/fab/Images/wallpapers/" # path to the folder with background images
 unique = true # set a different wallpaper for each screen
 ```
 
