@@ -29,7 +29,7 @@ clear_command = "swww clear"
 Note that for applications like `swww`, you'll need to start a daemon separately (eg: from `hyprland.conf`).
 
 > [!note]
-> **Added in version 2.2.0**
+> **Added in version 2.2.0, format changed in 2.2.5**
 
 # Commands
 
@@ -56,7 +56,11 @@ How long (in minutes) a background should stay in place
 
 ## `command` (optional)
 
-Overrides the default command to set the background image. The image path will be appended to this command.
+Overrides the default command to set the background image. [variables] are replaced with the appropriate values, you must use a "[file]" placeholder for the image path. eg:
+
+```
+swaybg -m fill -i "[file]"
+```
 
 ## `clear_command` (optional)
 
@@ -73,3 +77,16 @@ List of valid wallpaper image extensions.
 defaults to `false`
 
 When enabled, will also search sub-directories recursively.
+
+
+## `unique`
+
+defaults to `false`
+
+When enabled, will set a different wallpaper for each screen.
+
+If you are not using the default application, ensure you are using "[output]" in the command template.
+Example for swaybg: `swaybg -o [output] -m fill -i "[file]"`
+
+> [!note]
+> Added in 2.2.5
