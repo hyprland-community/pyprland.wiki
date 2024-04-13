@@ -1,0 +1,16 @@
+Runs [gBar](https://github.com/scorpion-26/gBar) on the "best" monitor from a list of monitors.
+
+# Configuration
+
+
+## `monitors`
+
+List of monitors to chose from, the first have higher priority over the second one etc...
+
+
+# Example
+
+```sh
+[gbar]
+monitors = ["DP-1", "HDMI-1", "HDMI-1-A"]
+```
