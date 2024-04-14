@@ -42,4 +42,5 @@
         If you think the multi-screen behavior of Hyprland is not usable or broken/unexpected, this is probably for you.
 - 🌟🌟🌟 [[shift_monitors]] moves workspaces from monitor to monitor (caroussel)
 - 🌟🌟🌟 [[monitors]] allows relative placement of monitors
+- 🌟 [[gbar]] improves multi-monitor handling of the status bar - only *gBar* is supported at the moment
 

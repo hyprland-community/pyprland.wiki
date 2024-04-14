@@ -3,6 +3,7 @@
 - [[Plugins]]
     - [[expose]]
     - [[fetch_client_menu]]
+    - [[gbar]]
     - [[layout_center]]
     - [[lost_windows]]
     - [[magnify]]
