@@ -1,5 +1,8 @@
 Runs [gBar](https://github.com/scorpion-26/gBar) on the "best" monitor from a list of monitors.
 
+> [!note]
+> Added in 2.2.6
+
 # Commands
 
 - `gbar restart` - Restart gBar on the "best" monitor.
