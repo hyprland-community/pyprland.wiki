@@ -79,6 +79,12 @@ Preferably start the process with hyprland, adding to `hyprland.conf`:
 exec-once = pypr
 ```
 
+or if you run into troubles (use the first version once your configuration is stable):
+
+```ini
+exec-once = pypr --debug /tmp/pypr.log
+```
+
 > [!note]
 > To avoid issues (eg: you have a complex setup, maybe using a virtual environment), you may want to set the full path (eg: `/home/bob/venv/bin/pypr`).
 > You can get it from `which pypr` in a working terminal
