@@ -73,16 +73,19 @@ pip install pyprland
 
 ## Running
 
+> [!warning]
+> If you messed with something else than your OS packaging system to get `pypr` installed, use the full path to the `pypr` command.
+
 Preferably start the process with hyprland, adding to `hyprland.conf`:
 
 ```ini
-exec-once = pypr
+exec-once = /usr/bin/pypr
 ```
 
 or if you run into troubles (use the first version once your configuration is stable):
 
 ```ini
-exec-once = pypr --debug /tmp/pypr.log
+exec-once = /usr/bin/pypr --debug /tmp/pypr.log
 ```
 
 > [!note]
