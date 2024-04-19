@@ -119,3 +119,14 @@ Instead of moving the scratchpad to the focused screen, it will hide the scratch
 
 > [!note]
 > Added in 2.2.4
+
+## `allow_special_workspaces` (optional)
+
+Default value is `true` unless using *Hyprland* < 0.39 where this behavior can't be controlled and is disabled.
+
+When enabled, you can toggle a scratchpad over a special workspace.
+It will always use the "normal" workspace otherwise.
+
+> [!note]
+> Added in 2.2.9
+

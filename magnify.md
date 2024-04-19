@@ -22,3 +22,11 @@ pypr zoom +1  # will set zoom to 3x
 pypr zoom  # will set zoom to 1x
 pypr zoom 1 # will (also) set zoom to 1x - effectively doing nothing
 ```
+
+## `duration` (optional)
+
+> Added in version 2.2.9
+
+Default value is `15`
+
+Duration in tenths of a second for the zoom animation to last, set to `0` to disable animations.
