@@ -5,7 +5,11 @@ For a similar feature using a menu, try the [fetch_client_menu](fetch_client_men
 Sample `hyprland.conf`:
 
 ```bash
+# Setup the key binding
 bind = $mainMod, B, exec, pypr expose
+
+# Add some style to the "exposed" workspace
+workspace = special:exposed,gapsout:60,gapsin:30,bordersize:5,border:true,shadow:false
 ```
 `MOD+B` will bring every client to the focused workspace, pressed again it will go to this workspace.
 
