@@ -6,6 +6,13 @@
 
 # Configuration
 
+Sample `hyprland.conf`:
+
+```sh
+bind = $mainMod , Z, exec, pypr zoom ++0.5
+bind = $mainMod SHIFT, Z, exec, pypr zoom
+```
+
 
 ## `factor` (optional)
 
