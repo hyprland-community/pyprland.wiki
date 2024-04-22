@@ -53,6 +53,7 @@ When you create a scratchpad called "name", it will be hidden in `special:scratc
 - `toggle <scratchpad name>`  toggles the given scratchpads (use multiple *space separated* names to synchronize visibility based on the first scratchpad provided)
 - `show <scratchpad name>`  shows the given scratchpad
 - `hide <scratchpad name>`  hides the given scratchpad
+- `attach`  toggles attaching/anchoring the currently focused window to the (last used) scratchpad
 
 
 # Configuration
