@@ -40,6 +40,7 @@ Shortcuts are generally needed:
 ```ini
 bind = $mainMod,V,exec,pypr toggle volume
 bind = $mainMod,A,exec,pypr toggle term
+bind = $mainMod,Y,exec,pypr attach
 ```
 
 Note that when `class` is provided, the window is automatically managed by pyprland.
