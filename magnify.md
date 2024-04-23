@@ -31,10 +31,7 @@ pypr zoom 1 # will (also) set zoom to 1x - effectively doing nothing
 ```
 
 > [!TIP]
-> In versions > 2.2.9 you can use an exponential scale for a more linear feeling on the zooming, using "++" or "--", for example:
-> ```sh
-> pypr zoom ++0.5
-> ```
+> In versions > 2.2.9 you can use an exponential scale for a more linear feeling on the zooming, using "++" or "--", as in `pypr zoom ++0.5`.
 
 ## `duration` (optional)
 
