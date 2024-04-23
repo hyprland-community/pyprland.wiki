@@ -5,6 +5,13 @@
     - If this integer is prefixed with "+" or "-", it will *update* the current scale factor (added in version 2.1.4).
         - Use "++" or "--", to use a more natural non-linear scale (added in version 2.2.9).
 
+> [!NOTE]
+>
+> The non-linear scale is calculated as powers of two, eg:
+> 
+> - `zoom ++1` => 2x, 4x, 8x, 16x, ...
+> - `zoom ++0.5` => 1.4x 2x 2.8x 4x 5.7x 8x 11.3x 16x 22.6x ...
+
 # Configuration
 
 Sample `hyprland.conf`:
