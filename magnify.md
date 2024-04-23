@@ -3,6 +3,7 @@
 - `zoom [value]`: if no value, toggles magnification.
     - If an integer is provided, it will set as scaling factor.
     - If this integer is prefixed with "+" or "-", it will *update* the current scale factor (added in version 2.1.4).
+    - If this integer is prefixed with "++" or "--", it will *update* the current scale factor using a non-linear scale (added in version 2.2.9).
 
 # Configuration
 
@@ -19,9 +20,6 @@ bind = $mainMod SHIFT, Z, exec, pypr zoom
 default value is `2`
 
 Scaling factor to be used when no value is provided.
-
-> [!TIP]
-> In versions > 2.2.9 you can use an exponential scale for a more linear feeling on the zooming, using "++" or "--", as in `pypr zoom ++0.5`.
 
 # Example
 
