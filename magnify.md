@@ -20,6 +20,8 @@ default value is `2`
 
 Scaling factor to be used when no value is provided.
 
+> [!TIP]
+> In versions > 2.2.9 you can use an exponential scale for a more linear feeling on the zooming, using "++" or "--", as in `pypr zoom ++0.5`.
 
 # Example
 
@@ -29,9 +31,6 @@ pypr zoom +1  # will set zoom to 3x
 pypr zoom  # will set zoom to 1x
 pypr zoom 1 # will (also) set zoom to 1x - effectively doing nothing
 ```
-
-> [!TIP]
-> In versions > 2.2.9 you can use an exponential scale for a more linear feeling on the zooming, using "++" or "--", as in `pypr zoom ++0.5`.
 
 ## `duration` (optional)
 
