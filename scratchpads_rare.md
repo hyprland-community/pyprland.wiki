@@ -122,7 +122,7 @@ Instead of moving the scratchpad to the focused screen, it will hide the scratch
 
 ## `allow_special_workspaces` (optional)
 
-Default value is `true` unless using *Hyprland* < 0.39 where this behavior can't be controlled and is disabled.
+Default value is `false` (can't be enabled when using *Hyprland* < 0.39 where this behavior can't be controlled and is disabled).
 
 When enabled, you can toggle a scratchpad over a special workspace.
 It will always use the "normal" workspace otherwise.
@@ -130,3 +130,12 @@ It will always use the "normal" workspace otherwise.
 > [!note]
 > Added in 2.2.9
 
+## `smart_focus` (optional)
+
+Default value is `true`.
+
+When enabled, the focus will be restored in a best effort way as en attempt to improve the user experience.
+If you face issues such as spontaneous workspace changes, you can disable this feature.
+
+> [!note]
+> Added in 2.2.13

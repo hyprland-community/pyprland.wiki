@@ -122,6 +122,16 @@ class = "term_quake"
 > [!note]
 > If `position` is not provided, the window is placed according to `margin` on one axis and centered on the other.
 
+## `multi` (optional)
+
+Defaults to `true`.
+
+When set to `false`, only one client window is supported for this scratchpad.
+Otherwise other matching windows will be **attach**ed to the scratchpad.
+
+
+> [!note]
+> Added in 2.2.13
 
 # Advanced configuration 
 
