@@ -1,5 +1,3 @@
-## Nix
-
 You are recommended to get the latest pyprland package from the `flake.nix`
 provided within this repository. To use it in your system, you may add pyprland
 to your flake inputs.
