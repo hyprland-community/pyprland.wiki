@@ -52,7 +52,10 @@ include = ["/shared/pyprland.toml", "~/pypr_extra_config.toml"]
 
 ## Installation
 
-Check your OS package manager first, eg, for Archlinux, you can find it on AUR, eg with [yay](https://github.com/Jguer/yay): `yay pyprland`
+Check your OS package manager first, eg:
+
+- Archlinux: you can find it on AUR, eg with [yay](https://github.com/Jguer/yay): `yay pyprland`
+- NixOS: Instructions in the [[Nix]] page
 
 Otherwise, use the python package manager *inside a virtual environment* (`python -m venv somefolder && source ./somefolder/bin/activate`):
 
