@@ -31,7 +31,8 @@ title = "re:.*some string.*"
 
 ## `class_match` (DEPRECATED)
 
-** replaced by `match_by` in versions > 2.2.4 **
+> [!important]
+> Has been replaced by `match_by` in versions > 2.2.4
 
 Will set `match_by="class"` if set to `true` - support will be dropped in the future.
 
