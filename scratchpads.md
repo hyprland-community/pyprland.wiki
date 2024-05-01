@@ -137,8 +137,8 @@ Otherwise other matching windows will be **attach**ed to the scratchpad.
 
 To go beyond the basic setup and have a look at every configuration item, you can read the following pages:
 
-- [Rare](scratchpads_rare) contains options for fine-tuners or specific tastes (eg: i3 compatibility)
-- [Advanced](scratchpads_advanced) contains options for "broken" applications, use only if you can't get it to work otherwise
+- [Advanced](scratchpads_advanced) contains options for fine-tuners or specific tastes (eg: i3 compatibility)
+- [Non-Standard](scratchpads_nonstandard) contains options for "broken" applications like progressive web apps (PWA) or emacsclient, use only if you can't get it to work otherwis
 
 You can also find more
 
