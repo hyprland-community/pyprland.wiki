@@ -1,5 +1,7 @@
 Runs [gBar](https://github.com/scorpion-26/gBar) on the "best" monitor from a list of monitors.
 
+Will take care of starting gbar on startup (you must not run it from another source like `hyprland.conf`).
+
 > [!note]
 > Added in 2.2.6
 
