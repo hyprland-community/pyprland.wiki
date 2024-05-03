@@ -8,13 +8,18 @@ Configuration example:
 "Open Jira ticket" = 'open-jira-ticket "$(wl-paste)"'
 Relayout = "pypr relayout"
 "Fetch window" = "pypr fetch_client_menu"
-"Hyprland socket" = 'kitty  socat - "UNIX-CONNECT:/tmp/hypr/$HYPRLAND_INSTANCE_SIGNATURE/.socket2.sock"'
-"Hyprland logs" = 'kitty tail -f /tmp/hypr/$HYPRLAND_INSTANCE_SIGNATURE/hyprland.log'
+"Hyprland socket" = 'kitty  socat - "UNIX-CONNECT:$XDG_RUNTIME_DIR/hypr/$HYPRLAND_INSTANCE_SIGNATURE/.socket2.sock"'
+"Hyprland logs" = 'kitty tail -f $XDG_RUNTIME_DIR/hypr/$HYPRLAND_INSTANCE_SIGNATURE/hyprland.log'
 
 "Serial USB Term" = [
     {name="device", command="ls -1 /dev/ttyUSB*; ls -1 /dev/ttyACM*"},
     {name="speed", options=["115200", "9600", "38400", "115200", "256000", "512000"]},
     "kitty miniterm --raw --eol LF [device] [speed]"
+]
+
+"Color picker" = [
+    {name="format", options=["hex", "rgb", "hsv", "hsl", "cmyk"]},
+    "sleep 0.2; hyprpicker --format [format] | wl-copy" # sleep to let the menu close before the picker opens
 ]
 ```
 
