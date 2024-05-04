@@ -80,3 +80,15 @@ By default, the layout computation happens one second after the event is receive
 
 You can change this value using this option.
 
+## `hotplug_commands` (optional)
+
+None by default, allows to run a command when a given monitor is plugged.
+
+> Added in 2.2.16 - considered experimental / subject to changes - feedback welcome
+
+Example to load a specific profile using [wlr layout ui](https://github.com/fdev31/wlr-layout-ui):
+
+```toml
+[monitors.hotplug_commands]
+"DELL P2417H CJFH277Q3HCB" = "wlrlui rotated"
+```
