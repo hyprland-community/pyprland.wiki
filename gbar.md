@@ -7,7 +7,7 @@ Will take care of starting gbar on startup (you must not run it from another sou
 
 # Commands
 
-- `gbar restart` - Restart gBar on the "best" monitor.
+- `gbar restart` - Restart/refresh gBar on the "best" monitor.
 
 # Configuration
 
