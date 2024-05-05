@@ -2,6 +2,9 @@
 
 ## `skip_windowrules` (optional)
 
+> [!note]
+> Added in 2.2.17
+
 Default value is `[]`
 Allows you to skip the window rules for a specific scratchpad.
 Available rules are:
@@ -21,8 +24,6 @@ size = "60% 60%"
 skip_windowrules = ["aspect", "workspace"]
 ```
 
-> [!note]
-> Added in 2.2.17
 
 ## `match_by` (optional)
 
