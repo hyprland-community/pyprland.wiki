@@ -1,5 +1,29 @@
 # Troubleshooting configuration options for scratchpads
 
+## `skip_windowrules` (optional)
+
+Default value is `[]`
+Allows you to skip the window rules for a specific scratchpad.
+Available rules are:
+
+- "aspect" controlling size and position
+- "float" controlling the floating state
+- "workspace" which moves the window to its own workspace
+
+If you are using an application which can spawn multiple windows, you can skip rules made to improve the initial display of the window.
+
+```toml
+[scratchpads.filemanager]
+animation = "fromBottom"
+command = "nemo"
+class = "nemo"
+size = "60% 60%"
+skip_windowrules = ["aspect", "workspace"]
+```
+
+> [!note]
+> Added in 2.2.17
+
 ## `match_by` (optional)
 
 Default value is `"pid"`
