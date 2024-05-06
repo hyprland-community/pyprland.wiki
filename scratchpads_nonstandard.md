@@ -13,7 +13,7 @@ Available rules are:
 - "float" controlling the floating state
 - "workspace" which moves the window to its own workspace
 
-If you are using an application which can spawn multiple windows, you can skip rules made to improve the initial display of the window.
+If you are using an application which can spawn multiple windows and you can't see them, you can skip rules made to improve the initial display of the window.
 
 ```toml
 [scratchpads.filemanager]
