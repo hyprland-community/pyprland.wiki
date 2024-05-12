@@ -40,7 +40,7 @@ Relayout = "pypr relayout"
 
 # Configuration
 
-All the [menu](_menu) configuration items are also available.
+All the [[Menu]] configuration items are also available.
 
 ## `entries`
 
