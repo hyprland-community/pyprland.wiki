@@ -24,6 +24,6 @@ No other configuration needed, here `MOD+SHIFT+N` will show every window in "sta
 
     It can also be achieved with a keybinding in `hyprland.conf`:
     ```bash
-        bind = $mainMod SHIFT, N, togglespecialworkspace, minimized
+    bind = $mainMod SHIFT, N, togglespecialworkspace, minimized
     ```
 
