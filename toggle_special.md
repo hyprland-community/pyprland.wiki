@@ -23,6 +23,7 @@ No other configuration needed, here `MOD+SHIFT+N` will show every window in "sta
     To toggle the state back to a normal workspace, you'll need to `hyprctl dispatch togglespecialworkspace minimized` (here "minimized" is used as name, which is the default value when you `pypr toggle_special`)
 
     It can also be achieved with a keybinding:
-
-        `bind = $mainMod SHIFT, N, togglespecialworkspace, minimized` in `hyprland.conf`
+    ```bash
+        bind = $mainMod SHIFT, N, togglespecialworkspace, minimized` in `hyprland.conf`
+    ```
 
