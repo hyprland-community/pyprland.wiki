@@ -17,8 +17,8 @@ No other configuration needed, here `MOD+SHIFT+N` will show every window in "sta
 
 # Commands
 
-- `toggle_special [name]`: moves the focused window to the special workspace "name", or move it back to the active workspace.
-    If none set, a special workspace called "minimized" will be used.
+- `toggle_special [name]`: moves the focused window to the special workspace `name`, or move it back to the active workspace.
+    If none set, "minimized" will be used.
 
     To toggle the state back to a normal workspace, you'll need to `hyprctl dispatch togglespecialworkspace minimized` (here "minimized" is used as name, which is the default value when you `pypr toggle_special`)
 
