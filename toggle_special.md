@@ -17,10 +17,3 @@ No other configuration needed, here `MOD+SHIFT+N` will show every window in "sta
 - `toggle_special [name]`: moves the focused window to the special workspace `name`, or move it back to the active workspace.
     If none set, "minimized" will be used.
 
-    To toggle the state back to a normal workspace, you'll need to `hyprctl dispatch togglespecialworkspace minimized` (here "minimized" is used as name, which is the default value when you `pypr toggle_special`)
-
-    It can also be achieved with a keybinding in `hyprland.conf`:
-    ```bash
-    bind = $mainMod SHIFT, N, togglespecialworkspace, minimized
-    ```
-
