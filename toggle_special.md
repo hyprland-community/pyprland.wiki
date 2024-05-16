@@ -1,7 +1,6 @@
 Transfers the window to/from a designated workspace based on the visibility status of that workspace.
 
 Allows moving the focused window to a special workspace and back. Must be complemented with the `togglespecialworkspace` Hyprland's command for a better user experience.
-If not specified, uses the "minimized" special workspace.
 
 Sample `hyprland.conf`:
 
