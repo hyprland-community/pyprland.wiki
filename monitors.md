@@ -50,9 +50,10 @@ Supported placements are:
 - bottomOf
 - \<one of the above>(center|middle|end)Of
 
-> [!info]
-> If you don't like the screen to align on the start of the given border, you can use `center` (or `middle`) to center it or `end` to stick it to the opposite border.
-> Eg: "topCenterOf", "leftEndOf", etc...
+
+>  [!important]
+>  If you don't like the screen to align on the start of the given border, you can use `center` (or `middle`) to center it or `end` to stick it to the opposite border.
+>  Eg: "topCenterOf", "leftEndOf", etc...
 
 You can separate the terms with "_" to improve the readability, as in "top_center_of".
 
