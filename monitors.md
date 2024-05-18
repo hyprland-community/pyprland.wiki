@@ -73,9 +73,10 @@ You can change this value using this option.
 
 ## `hotplug_command` (optional)
 
+> _Added in 2.3.0_
+
 None by default, allows to run a command when any monitor is plugged.
 
-> *Added in 2.3.0*
 
 ```toml
 [monitors]
@@ -84,7 +85,7 @@ hotplug_commands = "wlrlui -m"
 
 ## `hotplug_commands` (optional)
 
-> *Added in 2.2.16*
+> _Added in 2.2.16_
 
 None by default, allows to run a command when a given monitor is plugged.
 
@@ -97,10 +98,10 @@ Example to load a specific profile using [wlr layout ui](https://github.com/fdev
 
 ## `unknown` (optional)
 
+> _Added in 2.3.0_
+
 None by default,
 allows to run a command when no monitor layout has been changed (no rule applied).
-
-> *Added in 2.3.0*
 
 ```toml
 [monitors]

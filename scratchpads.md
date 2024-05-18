@@ -124,6 +124,8 @@ class = "term_quake"
 
 ## `multi` (optional)
 
+> _Added in 2.2.13_
+
 Defaults to `true`.
 
 When set to `false`, only one client window is supported for this scratchpad.
@@ -131,26 +133,21 @@ Otherwise other matching windows will be **attach**ed to the scratchpad.
 
 In case your scratchpad application spawns multiple windows and run into troubles check the [[skip_windowrules|scratchpads_nonstandard#skip_windowrules]] option.
 
-
-> [!note]
-> Added in 2.2.13
-
-# Advanced configuration 
+# Advanced configuration
 
 To go beyond the basic setup and have a look at every configuration item, you can read the following pages:
 
 - [Advanced](scratchpads_advanced) contains options for fine-tuners or specific tastes (eg: i3 compatibility)
-- [Non-Standard](scratchpads_nonstandard) contains options for "broken" applications like progressive web apps (PWA) or emacsclient, use only if you can't get it to work otherwis
+- [Non-Standard](scratchpads_nonstandard) contains options for "broken" applications like progressive web apps (PWA) or emacsclient, use only if you can't get it to work otherwise
 
 You can also find more
 
 # Monitor specific overrides
 
+> _Added in 2.0.6_
+
 You can use different settings for a specific screen.
 Most attributes related to the display can be changed (not `command`, `class` or `process_tracking` for instance).
-
-> [!note]
-> Added in 2.0.6
 
 Use the `monitor.<monitor name>` configuration item to override values, eg:
 

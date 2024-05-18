@@ -35,8 +35,7 @@ bind = $mainMod, up, movefocus, u
 bind = $mainMod, down, movefocus, d
 ```
 
-> [!note]
-> **Added in version 1.8.0**
+> _Added in version 1.8.0_
 
 # Command
 

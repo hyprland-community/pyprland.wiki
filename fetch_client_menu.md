@@ -8,8 +8,7 @@ This feature can also be provided by this plugin in the future, faster [if reque
 
 Sample `hyprland.conf`:
 
-> [!note]
-> Added in 1.10
+> _Added in 1.10_
 
 # Commands
 

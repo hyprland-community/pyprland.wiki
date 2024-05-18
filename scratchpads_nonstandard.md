@@ -2,8 +2,7 @@
 
 ## `skip_windowrules` (optional)
 
-> [!note]
-> Added in 2.2.17
+> _Added in 2.2.17_
 
 Default value is `[]`
 Allows you to skip the window rules for a specific scratchpad.
@@ -24,8 +23,9 @@ size = "60% 60%"
 skip_windowrules = ["aspect", "workspace"]
 ```
 
-
 ## `match_by` (optional)
+
+> _Added in 2.2.5_
 
 Default value is `"pid"`
 When set to a sensitive client property value (eg: `class`, `initialClass`, `title`, `initialTitle`), will match the client window using the provided property instead of the PID of the process.
@@ -37,7 +37,6 @@ class = "my-web-app"
 ```
 
 or
-
 
 ```toml
 match_by = "initialClass"
@@ -51,16 +50,12 @@ match_by = "title"
 title = "re:.*some string.*"
 ```
 
-> [!note]
-> Added in 2.2.5
-
 ## `class_match` (DEPRECATED)
 
 > [!important]
 > Has been replaced by `match_by` in versions > 2.2.4
 
 Will set `match_by="class"` if set to `true` - support will be dropped in the future.
-
 
 ## `process_tracking` (optional)
 
@@ -94,4 +89,3 @@ process_tracking = false
 > To list windows by class and title you can use:
 > - `hyprctl -j clients | jq '.[]|[.class,.title]'`
 > - or if you prefer a graphical tool: `rofi -show window`
-

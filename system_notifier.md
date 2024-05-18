@@ -36,8 +36,7 @@ pattern = "usb \d+-[0-9.]+: Product: "
 filter = "s/.*usb \d+-[0-9.]+: Product: (.*)/USB plugged: \1/"
 ```
 
-> [!note]
-> **Added in version 2.2.0**
+> _Added in version 2.2.0_
 
 # Configuration
 

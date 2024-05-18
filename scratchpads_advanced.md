@@ -17,6 +17,8 @@ Use `hysteresis` to change the reactivity
 
 ## `hysteresis` (optional)
 
+> _Added in 2.0.1_
+
 Defaults to `0.4` (seconds)
 
 Controls how fast a scratchpad hiding on unfocus will react. Check `unfocus` option.
@@ -24,9 +26,6 @@ Set to `0` to disable (immediate reaction, as in versions < 2.0.1)
 
 > [!important]
 > Only relevant when `unfocus="hide"` is used.
-
-> [!note]
-> Added in 2.0.1
 
 ## `margin` (optional)
 
@@ -50,6 +49,7 @@ To ensure a window will not be too large on a wide screen for instance:
 size = "60% 30%"
 max_size = "1200px 100%"
 ```
+
 ## `lazy` (optional)
 
 default to `false`.
@@ -59,17 +59,14 @@ when set to `true`, prevents the command from being started when pypr starts, it
 - Good: saves resources when the scratchpad isn't needed
 - Bad: slows down the first display (app has to launch before showing)
 
-
 ## `preserve_aspect` (optional)
+
+> _Added in 2.0.7_
 
 Not set by default.
 When set to `true`, will preserve the size and position of the scratchpad when called repeatedly from the same monitor and workspace even though an `animation` , `position` or `size` is used (those will be used for the initial setting only).
 
 Forces the `lazy` option.
-
-> [!note]
-> Added in 2.0.7
-
 
 ## `offset` (optional)
 
@@ -84,6 +81,8 @@ Number of pixels for the **hide** sliding animation (how far the window will go)
 
 ## `hide_delay` (optional)
 
+> _Added in 2.2.4_
+
 Defaults to `0.2`
 
 Delay (in seconds) after which the hide animation happens, before hiding the scratchpad.
@@ -94,21 +93,19 @@ Rule of thumb, if you have an animation with speed "7", as in:
 ```
 You can divide the value by two and round to the lowest value, here `3`, then divide by 10, leading to `hide_delay = 0.3`.
 
-> [!note]
-> Added in 2.2.4
-
 ## `restore_focus` (optional)
 
 Enabled by default, set to `false` if you don't want the focused state to be restored when a scratchpad is hidden.
 
 ## `force_monitor` (optional)
 
+> _Added in 2.1.1_
+
 If set to some monitor name (eg: `"DP-1"`), it will always use this monitor to show the scratchpad.
 
-> [!note]
-> Added in 2.1.1
-
 ## `alt_toggle` (optional)
+
+> _Added in 2.2.4_
 
 Default value is `false`
 
@@ -117,25 +114,21 @@ It applies when the `toggle` command is triggered and the toggled scratchpad is 
 
 Instead of moving the scratchpad to the focused screen, it will hide the scratchpad.
 
-> [!note]
-> Added in 2.2.4
-
 ## `allow_special_workspaces` (optional)
+
+> _Added in 2.2.9_
 
 Default value is `false` (can't be enabled when using *Hyprland* < 0.39 where this behavior can't be controlled and is disabled).
 
 When enabled, you can toggle a scratchpad over a special workspace.
 It will always use the "normal" workspace otherwise.
 
-> [!note]
-> Added in 2.2.9
-
 ## `smart_focus` (optional)
+
+> _Added in 2.2.13_
 
 Default value is `true`.
 
 When enabled, the focus will be restored in a best effort way as en attempt to improve the user experience.
 If you face issues such as spontaneous workspace changes, you can disable this feature.
 
-> [!note]
-> Added in 2.2.13

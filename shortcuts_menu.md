@@ -23,8 +23,7 @@ Relayout = "pypr relayout"
 ]
 ```
 
-> [!note]
-> **Added in version 1.9.0**
+> _Added in version 1.9.0_
 
 # Command
 
@@ -98,8 +97,7 @@ The last item of the list must be a string which is the command to run. Variable
 
 ## `command_start` & `command_end` / `submenu_start` & `submenu_end`
 
-> [!note]
-> Added in 1.10.2
+> _Added in 1.10.2_
 
 Allow adding some text (eg: icon) before / after a menu entry.
 
@@ -109,8 +107,7 @@ By default `submenu_end` is set to a right arrow sign, while other attributes ar
 
 ## `skip_single` (optional)
 
-> [!note]
-> **Added in version 2.0**
+> _Added in version 2.0_
 
 Defaults to `true`.
 When disabled, shows the menu even for single options

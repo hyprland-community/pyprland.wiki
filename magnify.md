@@ -9,7 +9,7 @@
 > [!NOTE]
 >
 > The non-linear scale is calculated as powers of two, eg:
-> 
+>
 > - `zoom ++1` → 2x, 4x, 8x, 16x...
 > - `zoom ++0.7` → 1.6x, 2.6x, 4.3x, 7.0x, 11.3x, 18.4x...
 > - `zoom ++0.5` → 1.4x, 2x, 2.8x, 4x, 5.7x, 8x, 11.3x, 16x...
@@ -41,7 +41,7 @@ pypr zoom 1 # will (also) set zoom to 1x - effectively doing nothing
 
 ## `duration` (optional)
 
-> Added in version 2.2.9
+> _Added in version 2.2.9_
 
 Default value is `15`
 

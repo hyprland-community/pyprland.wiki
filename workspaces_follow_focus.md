@@ -1,5 +1,5 @@
 Make non-visible workspaces follow the focused monitor.
-Also provides commands to switch between workspaces while preserving the current monitor assignments: 
+Also provides commands to switch between workspaces while preserving the current monitor assignments:
 
 Syntax:
 ```toml
@@ -22,4 +22,3 @@ bind = $mainMod, J, exec, pypr change_workspace -1
 ## `max_workspaces`
 
 Limits the number of workspaces when switching, defaults value is `10`.
-
