@@ -59,7 +59,8 @@ You can separate the terms with "_" to improve the readability, as in "top_cente
 
 Default to `ŧrue`.
 
-When set to `false`, do not initialize the monitor layout on startup or when configuration is reloaded.
+When set to `false`,
+do not initialize the monitor layout on startup or when configuration is reloaded.
 
 ## `full_relayout` (optional)
 
@@ -73,19 +74,43 @@ When set to `false`, use the former incremental layout, trying to minimize chang
 
 ## `new_monitor_delay` (optional)
 
-By default, the layout computation happens one second after the event is received to let time for things to settle.
+By default,
+the layout computation happens one second after the event is received to let time for things to settle.
 
 You can change this value using this option.
 
+## `hotplug_command` (optional)
+
+None by default, allows to run a command when any monitor is plugged.
+
+[Context: "Added in 2.3.0"]
+
+```toml
+[monitors]
+hotplug_commands = "wlrlui -m"
+```
+
 ## `hotplug_commands` (optional)
 
-None by default, allows to run a command when a given monitor is plugged.
+[Context: "Added in 2.2.16"]
 
-> Added in 2.2.16 - considered experimental / subject to changes - feedback welcome
+None by default, allows to run a command when a given monitor is plugged.
 
 Example to load a specific profile using [wlr layout ui](https://github.com/fdev31/wlr-layout-ui):
 
 ```toml
 [monitors.hotplug_commands]
 "DELL P2417H CJFH277Q3HCB" = "wlrlui rotated"
+```
+
+## `unknown` (optional)
+
+None by default,
+allows to run a command when no monitor layout has been changed (no rule applied).
+
+[Context: "Added in 2.3.0"]
+
+```toml
+[monitors]
+unknown = "wlrlui"
 ```
