@@ -7,8 +7,6 @@ Useful if you have multiple monitors connected to a video signal switch or using
 Syntax:
 
 ```toml
-[monitors]
-
 [monitors.placement]
 "description match".placement = "other description match"
 ```
