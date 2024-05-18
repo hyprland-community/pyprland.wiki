@@ -62,15 +62,7 @@ Default to `ŧrue`.
 When set to `false`,
 do not initialize the monitor layout on startup or when configuration is reloaded.
 
-## `full_relayout` (optional)
-
-Default to `true`.
-
-When set to `false`, use the former incremental layout, trying to minimize changes.
-
-> [!important]
->
-> This command is planned to be deprecated/removed. If you need it, report some [feedback](https://github.com/hyprland-community/pyprland/issues/new/choose)
+## `full_relayout` (legacy - always enabled now)
 
 ## `new_monitor_delay` (optional)
 
@@ -83,7 +75,7 @@ You can change this value using this option.
 
 None by default, allows to run a command when any monitor is plugged.
 
-[Context: "Added in 2.3.0"]
+> *Added in 2.3.0*
 
 ```toml
 [monitors]
@@ -92,7 +84,7 @@ hotplug_commands = "wlrlui -m"
 
 ## `hotplug_commands` (optional)
 
-[Context: "Added in 2.2.16"]
+> *Added in 2.2.16*
 
 None by default, allows to run a command when a given monitor is plugged.
 
@@ -108,7 +100,7 @@ Example to load a specific profile using [wlr layout ui](https://github.com/fdev
 None by default,
 allows to run a command when no monitor layout has been changed (no rule applied).
 
-[Context: "Added in 2.3.0"]
+> *Added in 2.3.0*
 
 ```toml
 [monitors]
