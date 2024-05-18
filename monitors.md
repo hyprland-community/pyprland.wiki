@@ -8,7 +8,6 @@ Syntax:
 
 ```toml
 [monitors]
-unknown = "program to run"
 
 [monitors.placement]
 "description match".placement = "other description match"
@@ -25,7 +24,7 @@ Sony.Top_Of = ["BenQ"]
 # Thanks to TOML format, complex configurations can use separate "sections" for clarity, eg:
 
 [monitors.placement."My monitor brand"]
-# You can also use "port" names such as *HDMI-A-1*, *DP-1*, etc... 
+# You can also use "port" names such as *HDMI-A-1*, *DP-1*, etc...
 leftOf = "eDP-1"
 
 # lists are possible on the right part of the assignment:
