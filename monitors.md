@@ -62,15 +62,23 @@ Supported placements are:
 
 You can separate the terms with "_" to improve the readability, as in "top_center_of".
 
-### monitor settings
+### monitor settings (since 2.3.2)
 
-Starting from 2.3.2, you can also set the scale, transform and rate for a given monitor, eg:
+Not only can you place monitors relatively to each other, but you can also set specific settings for a given monitor.
+
+The following settings are supported:
+
+- scale
+- transform
+- rate
+- resolution
 
 ```toml
 [monitors.placement."My monitor brand"]
 rate = 60
 scale = 1.5
 transform = 1 # 0: normal, 1: 90°, 2: 180°, 3: 270°, 4: flipped, 5: flipped 90°, 6: flipped 180°, 7: flipped 270°
+resolution = "1920x1080"  # can also be expressed as [1920, 1080]
 ```
 
 ## `startup_relayout` (optional)
