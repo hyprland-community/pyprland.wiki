@@ -133,3 +133,11 @@ allows to run a command when no monitor layout has been changed (no rule applied
 [monitors]
 unknown = "wlrlui"
 ```
+
+## `trim_offset` (optional)
+
+> _Added in 2.3.2_
+
+`true` by default,
+
+Prevents having arbitrary window offsets or negative values.
