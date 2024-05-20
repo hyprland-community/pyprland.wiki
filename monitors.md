@@ -12,6 +12,7 @@ Syntax:
 ```
 
 Example to set a Sony monitor on top of the BenQ monitor:
+
 ```toml
 [monitors.placement]
 Sony.topOf = "BenQ"
@@ -27,6 +28,10 @@ leftOf = "eDP-1"
 
 # lists are possible on the right part of the assignment:
 rightOf = ["Sony", "BenQ"]
+
+# > 2.3.2: you can also set scale, transform & rate for a given monitor
+[monitors.placement.Microstep]
+rate = 100
 ```
 
 Try to keep the rules as simple as possible, but relatively complex scenarios are supported.
@@ -50,12 +55,23 @@ Supported placements are:
 - bottomOf
 - \<one of the above>(center|middle|end)Of
 
-
->  [!important]
->  If you don't like the screen to align on the start of the given border, you can use `center` (or `middle`) to center it or `end` to stick it to the opposite border.
->  Eg: "topCenterOf", "leftEndOf", etc...
+> [!important]
+> If you don't like the screen to align on the start of the given border,
+> you can use `center` (or `middle`) to center it or `end` to stick it to the opposite border.
+> Eg: "topCenterOf", "leftEndOf", etc...
 
 You can separate the terms with "_" to improve the readability, as in "top_center_of".
+
+### monitor settings
+
+Starting from 2.3.2, you can also set the scale, transform and rate for a given monitor, eg:
+
+```toml
+[monitors.placement."My monitor brand"]
+rate = 60
+scale = 1.5
+transform = 1 # 0: normal, 1: 90°, 2: 180°, 3: 270°, 4: flipped, 5: flipped 90°, 6: flipped 180°, 7: flipped 270°
+```
 
 ## `startup_relayout` (optional)
 
