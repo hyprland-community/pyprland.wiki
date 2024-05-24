@@ -29,10 +29,12 @@ However, this is possible to run those apps in a scratchpad by setting `process_
 
 Check [the `process_tracking` option](https://github.com/hyprland-community/pyprland/wiki/scratchpads_nonstandard#process_tracking-optional)
 
-## Pypr freezes for some time when I show a scratchpad for the first time
+## Scratchpads aren't responding for few seconds after trying to show one (which didn't show!)
 
 This may happen if an application is very slow to start.
 In that case pypr will wait for a window blocking other scratchpad's operation, before giving up after a few seconds.
+
+Note that other plugins shouldn't be blocked by it.
 
 ## Force hyprland version detection
 
