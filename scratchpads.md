@@ -29,7 +29,7 @@ margin = 50
 [scratchpads.volume]
 animation = "fromRight"
 command = "pavucontrol"
-class = "pavucontrol"
+class = "org.pulseaudio.pavucontrol"
 size = "40% 90%"
 unfocus = "hide"
 lazy = true

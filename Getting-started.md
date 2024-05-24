@@ -84,7 +84,7 @@ pip install pyprland
 
 > [!tip]
 > In case you don't want to deal with `pip` or `virtualenv` and don't have it in your package manager, ensure you have `asyncio` python package installed and use the following command:
-> 
+>
 > ```sh
 > curl https://raw.githubusercontent.com/hyprland-community/pyprland/main/scripts/get-pypr | sh
 > ```
@@ -180,7 +180,7 @@ size = "75% 60%"
 [scratchpads.volume]
 animation = "fromRight"
 command = "pavucontrol"
-class = "pavucontrol"
+class = "org.pulseaudio.pavucontrol"
 lazy = true
 size = "40% 90%"
 unfocus = "hide"
@@ -214,7 +214,7 @@ Leaving the configuration for plugins which are not enabled will have no impact.
 
 ### Pypr command
 
-In case you want to save some time when interracting with the daemon
+In case you want to save some time when interacting with the daemon
 you can use `socat` instead (needs to be installed). Example of a `pypr-cli` command (should be reachable from your environment's `PATH`):
 ```sh
 #!/bin/sh
