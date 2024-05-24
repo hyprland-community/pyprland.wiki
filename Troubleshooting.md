@@ -36,6 +36,8 @@ In that case pypr will wait for a window blocking other scratchpad's operation, 
 
 ## Force hyprland version detection
 
+_Added in 2.3.3_
+
 In case your `hyprctl version -j` command isn't returning an accurate version, you can make Pyprland ignore it and use a provided value instead:
 
 ```toml
