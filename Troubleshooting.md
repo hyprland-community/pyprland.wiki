@@ -1,9 +1,5 @@
 # General
 
-
-
-
-
 In case of trouble running a `pypr` command:
 - kill the existing pypr if any
 - run from the terminal adding `--debug /dev/null` to the arguments to get more information
@@ -12,7 +8,6 @@ If the client says it can't connect, then there is a high chance pypr daemon did
 
 In case you figure iXXXt's broken only when running from `hyprland.conf` using `exec-once`:
 
->
 > If a process isn't behaving properly, try `process_tracking = false` or `match_by = "class"`.
 > Check [this page](scratchpads_nonstandard).
 
@@ -38,3 +33,12 @@ Check [the `process_tracking` option](https://github.com/hyprland-community/pypr
 
 This may happen if an application is very slow to start.
 In that case pypr will wait for a window blocking other scratchpad's operation, before giving up after a few seconds.
+
+## Force hyprland version detection
+
+In case your `hyprctl version -j` command isn't returning an accurate version, you can make Pyprland ignore it and use a provided value instead:
+
+```toml
+[pyprland]
+hyprland_version = "0.41.0"
+```
