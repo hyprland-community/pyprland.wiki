@@ -1,6 +1,5 @@
 Easily toggle the visibility of applications you use the most.
 
-
 Configurable and flexible, while supporting complex setups it's easy to get started with:
 
 ```toml
@@ -51,11 +50,14 @@ When you create a scratchpad called "name", it will be hidden in `special:scratc
 
 # Commands
 
-- `toggle <scratchpad name>`  toggles the given scratchpads (use multiple *space separated* names to synchronize visibility based on the first scratchpad provided)
+- `toggle <scratchpad name>`  toggles the given scratchpads
+  - use multiple _space separated_ names to synchronize visibility based on the first scratchpad provided
 - `show <scratchpad name>`  shows the given scratchpad
 - `hide <scratchpad name>`  hides the given scratchpad
 - `attach`  toggles attaching/anchoring the currently focused window to the (last used) scratchpad
 
+> [!note]
+> In version 2.3.5 and up, you can use `*` as a _scratchpad name_ to target every scratchpad.
 
 # Configuration
 
@@ -81,9 +83,10 @@ No default value.
 
 Each time scratchpad is shown, window will be resized according to the provided values.
 
-For example on monitor of size `800x600` and `size= "80% 80%"` in config scratchpad always have size `640x480`, regardless of which monitor it was first launched on.
+For example on monitor of size `800x600` and `size= "80% 80%"` in config scratchpad always have size `640x480`,
+regardless of which monitor it was first launched on.
 
-**Format**
+### Format
 
 String with "x y" (or "width height") values using some units suffix:
 
@@ -91,12 +94,11 @@ String with "x y" (or "width height") values using some units suffix:
 - **pixels** for absolute values (`px` suffix), eg: `800px 600px`
 - a mix is possible, eg: `800px 40%`
 
-
 ## `class` (recommended)
 
 No default value.
 
-Allows *Pyprland* prepare the window for a correct animation and initial positioning.
+Allows _Pyprland_ prepare the window for a correct animation and initial positioning.
 
 > [!important]
 > This will set some rules to every matching class!
@@ -131,14 +133,16 @@ Defaults to `true`.
 When set to `false`, only one client window is supported for this scratchpad.
 Otherwise other matching windows will be **attach**ed to the scratchpad.
 
-In case your scratchpad application spawns multiple windows and run into troubles check the [[skip_windowrules|scratchpads_nonstandard#skip_windowrules]] option.
+In case your scratchpad application spawns multiple windows and run
+into troubles check the [[skip_windowrules|scratchpads_nonstandard#skip_windowrules]] option.
 
 # Advanced configuration
 
 To go beyond the basic setup and have a look at every configuration item, you can read the following pages:
 
 - [Advanced](scratchpads_advanced) contains options for fine-tuners or specific tastes (eg: i3 compatibility)
-- [Non-Standard](scratchpads_nonstandard) contains options for "broken" applications like progressive web apps (PWA) or emacsclient, use only if you can't get it to work otherwise
+- [Non-Standard](scratchpads_nonstandard) contains options for "broken" applications
+like progressive web apps (PWA) or emacsclient, use only if you can't get it to work otherwise
 
 You can also find more
 
@@ -156,6 +160,7 @@ Use the `monitor.<monitor name>` configuration item to override values, eg:
 position = "30% 50%"
 animation = "fromBottom"
 ```
+
 You may want to inline it for simple cases:
 
 ```toml
