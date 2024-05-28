@@ -57,7 +57,8 @@ When you create a scratchpad called "name", it will be hidden in `special:scratc
 - `attach`  toggles attaching/anchoring the currently focused window to the (last used) scratchpad
 
 > [!note]
-> In version 2.3.5 and up, you can use `*` as a _scratchpad name_ to target every scratchpad when using `show` or `hide`.
+> In version 2.3.5 and up, you can use `"*"` as a _scratchpad name_ to target every scratchpad when using `show` or `hide`.
+> You'll need to quote or escape the `*` character to avoid interpretation from your shell.
 
 # Configuration
 
