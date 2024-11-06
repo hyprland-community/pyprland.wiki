@@ -1,7 +1,1 @@
-Bring windows which are not reachable in the currently focused workspace.
-*Deprecated:* Was used to work around issues in Hyprland which have been fixed since then.
-
-# Command
-
-- `attract_lost`: brings the lost windows to the current screen / workspace
-
+Moved to https://hyprland-community.github.io/pyprland/lost_windows.html
